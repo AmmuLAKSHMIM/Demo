@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+    <header>
+        <h2>Contact Form</h2>
+    </header>
+    <main>
+        <form>
+            <section>
+                <h3>Personal Information</h3>
+                <p>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" required>
+                </p>
+            </section>
+    
+            <section>
+                <h3>Additional Details</h3>
+                <p>
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </p>
+                <p>
+                    <label>Skills:</label><br>
+                    <input type="checkbox" id="html" name="skills" value="html">
+                    <label for="html">HTML</label>
+                    <input type="checkbox" id="css" name="skills" value="css">
+                    <label for="css">CSS</label>
+                    <input type="checkbox" id="js" name="skills" value="javascript">
+                    <label for="js">JavaScript</label>
+                </p>
+            </section>
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+        </form>
+    </main>
+    <footer>
+        <p>Contact Page</p>
+    </footer>
+
+</body>
+</html>
